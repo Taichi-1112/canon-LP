@@ -1,153 +1,266 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>キヤノン採用LP | 技術の限界を、君の専門性で突破せよ</title>
-<script src="https://cdn.tailwindcss.com"></script>
-<style>
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>キヤノン採用LP | 高専生の専門性を、世界のスタンダードへ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
         .hero-bg {
-
-            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
-
-                        url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80');
-
+            background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)), 
+                        url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80');
             background-size: cover;
-
             background-position: center;
-
         }
-</style>
+        .gradient-text {
+            background: linear-gradient(90deg, #ff0000, #ff8888);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+        }
+        html { scroll-behavior: smooth; }
+    </style>
 </head>
 <body class="bg-gray-50 text-gray-900 antialiased font-sans">
-<header class="bg-white shadow-sm sticky top-0 z-50">
-<div class="container mx-auto px-6 py-4 flex justify-between items-center">
-<div class="text-2xl font-bold text-red-600">Canon</div>
-<nav class="hidden md:flex space-x-8 font-medium">
-<a href="#tech" class="hover:text-red-600">最先端技術</a>
-<a href="#growth" class="hover:text-red-600">成長環境</a>
-<a href="#culture" class="hover:text-red-600">社風</a>
-</nav>
-<a href="#" class="bg-red-600 text-white px-6 py-2 rounded-full font-bold hover:bg-red-700 transition">ENTRY</a>
-</div>
-</header>
-<section class="hero-bg h-[80vh] flex items-center justify-center text-center text-white">
-<div class="px-6">
-<h1 class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight">
 
-                カメラの枠を超え、<br><span class="text-red-500">世界の「不可能」を解像する。</span>
-</h1>
-<p class="text-lg md:text-xl max-w-2xl mx-auto mb-8 text-gray-300">
+    <header class="bg-white/90 backdrop-blur-md shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-3xl font-black text-red-600 tracking-tighter italic">Canon</div>
+            <nav class="hidden lg:flex space-x-6 font-bold text-sm">
+                <a href="#tech" class="hover:text-red-600 transition">技術</a>
+                <a href="#skills" class="hover:text-red-600 transition">獲得スキル</a>
+                <a href="#welfare" class="hover:text-red-600 transition">待遇・環境</a>
+                <a href="#persona" class="hover:text-red-600 transition">求める人物像</a>
+                <a href="#faq" class="hover:text-red-600 transition">Q&A</a>
+            </nav>
+            <a href="#" class="bg-red-600 text-white px-8 py-2 rounded-full font-bold hover:bg-red-700 transition shadow-lg text-sm">エントリー</a>
+        </div>
+    </header>
 
-                ナノインプリント、SPADセンサ、次世代CT。<br>
+    <section class="hero-bg h-[90vh] flex items-center justify-center text-center text-white">
+        <div class="px-6 max-w-5xl">
+            <span class="inline-block border border-red-500 text-red-500 px-4 py-1 rounded-full text-sm font-bold mb-6">FOR TECHNICAL COLLEGE STUDENTS</span>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-8 leading-[1.1]">
+                理論を、<span class="gradient-text">実体</span>へ。<br>
+                君の回路が、世界を解像する。
+            </h1>
+            <p class="text-xl md:text-2xl max-w-3xl mx-auto mb-10 text-gray-300 leading-relaxed">
+                高専で磨いた電気・電子・情報の礎。<br>
+                その知的好奇心を、ナノ、量子、AIの最前線で爆発させないか。
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-6">
+                <a href="#tech" class="bg-red-600 text-white px-10 py-4 rounded-lg font-bold text-lg hover:bg-red-700 transition">技術スペックを解剖する</a>
+                <a href="#welfare" class="bg-white text-black px-10 py-4 rounded-lg font-bold text-lg hover:bg-gray-200 transition">待遇・年収を確認する</a>
+            </div>
+        </div>
+    </section>
 
-                君が学ぶその専門性は、地球規模のインフラを動かす力になる。
-</p>
-<div class="flex flex-col md:flex-row justify-center gap-4">
-<a href="#tech" class="bg-white text-black px-8 py-3 rounded-lg font-bold hover:bg-gray-200">技術スペックを見る</a>
-</div>
-</div>
-</section>
-<section id="tech" class="py-20 bg-white">
-<div class="container mx-auto px-6">
-<h2 class="text-3xl font-bold text-center mb-16 underline decoration-red-600 decoration-4 underline-offset-8">最先端技術への挑戦</h2>
-<div class="grid md:grid-cols-3 gap-12">
-<div class="border-t-4 border-red-600 p-6 shadow-lg bg-gray-50">
-<span class="text-sm font-bold text-red-600 uppercase">Semiconductor</span>
-<h3 class="text-xl font-bold mt-2 mb-4">ナノインプリントリソグラフィ (NIL)</h3>
-<p class="text-sm text-gray-600 mb-4">光を使わず、ハンコのように回路を転写。微細化・低コスト・低消費電力を同時に実現する、従来の露光装置を凌駕する新技術。</p>
-<ul class="text-xs text-gray-500 space-y-1 italic">
-<li>#回路設計 #精密制御 #物理化学</li>
-</ul>
-</div>
-<div class="border-t-4 border-red-600 p-6 shadow-lg bg-gray-50">
-<span class="text-sm font-bold text-red-600 uppercase">Sensor</span>
-<h3 class="text-xl font-bold mt-2 mb-4">SPADセンサー</h3>
-<p class="text-sm text-gray-600 mb-4">暗闇をカラーで映し出す「1フォトン」を数える超高感度技術。監視、自動運転（LiDAR）、医用画像などへ展開中。</p>
-<ul class="text-xs text-gray-500 space-y-1 italic">
-<li>#半導体デバイス #信号処理 #量子力学</li>
-</ul>
-</div>
-<div class="border-t-4 border-red-600 p-6 shadow-lg bg-gray-50">
-<span class="text-sm font-bold text-red-600 uppercase">Medical</span>
-<h3 class="text-xl font-bold mt-2 mb-4">フォトンカウンティングCT</h3>
-<p class="text-sm text-gray-600 mb-4">被曝量を最小限に抑えつつ、従来のCTを上回る高精細な画像を取得。AIを用いた画像再構成技術で医療の質を変える。</p>
-<ul class="text-xs text-gray-500 space-y-1 italic">
-<li>#AI画像解析 #数理モデリング #医療機器</li>
-</ul>
-</div>
-</div>
-</div>
-</section>
-<section id="growth" class="py-20 bg-gray-100">
-<div class="container mx-auto px-6">
-<div class="flex flex-col md:flex-row items-center gap-12">
-<div class="md:w-1/2">
-<h2 class="text-3xl font-bold mb-6">技術のクロスオーバーが、<br>君を「専門家」にする。</h2>
-<p class="text-gray-700 mb-6 leading-relaxed">
+    <section id="tech" class="py-24 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-4">最先端技術への挑戦</h2>
+            <p class="text-gray-500 mb-16 uppercase tracking-widest font-bold text-sm">Advanced Technology</p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-10 rounded-2xl border-b-8 border-red-600 card-hover shadow-xl">
+                    <div class="bg-red-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-microchip text-2xl text-red-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">ナノインプリント<br>(NIL)</h3>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed">光を使わず「型」を押し当てる、半導体製造の革命。従来比でエネルギー消費を1/10に低減し、2nm世代以降の微細化に挑む。</p>
+                    <div class="flex flex-wrap gap-2 justify-center">
+                        <span class="bg-white text-xs px-3 py-1 rounded-full border border-gray-200">#ナノ制御</span>
+                        <span class="bg-white text-xs px-3 py-1 rounded-full border border-gray-200">#材料工学</span>
+                    </div>
+                </div>
 
-                        キヤノンには、製品ジャンルを超えて技術を共有する「技術プラットフォーム」があります。カメラで培った光学技術を、医療機器や宇宙産業に応用する。自身の専門性を多角的に磨ける環境が、ここにはあります。
-</p>
-<div class="space-y-4">
-<div class="flex items-start gap-4">
-<div class="bg-red-600 text-white p-2 rounded">✓</div>
-<div>
-<h4 class="font-bold">海外トレーニー制度</h4>
-<p class="text-sm text-gray-600">若手のうちから海外拠点で実務を経験。年間約20名を派遣。</p>
-</div>
-</div>
-<div class="flex items-start gap-4">
-<div class="bg-red-600 text-white p-2 rounded">✓</div>
-<div>
-<h4 class="font-bold">技術者海外留学制度</h4>
-<p class="text-sm text-gray-600">世界トップクラスの研究機関で、最先端の学問を学ぶ機会を提供。</p>
-</div>
-</div>
-</div>
-</div>
-<div class="md:w-1/2 grid grid-cols-2 gap-4">
-<div class="bg-white p-8 text-center rounded-lg shadow">
-<div class="text-3xl font-bold text-red-600 mb-2">3〜5%</div>
-<div class="text-sm font-medium">自発的離職率</div>
-</div>
-<div class="bg-white p-8 text-center rounded-lg shadow">
-<div class="text-3xl font-bold text-red-600 mb-2">約20名</div>
-<div class="text-sm font-medium">海外派遣人数/年</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section id="culture" class="py-20 bg-white">
-<div class="container mx-auto px-6 text-center">
-<h2 class="text-3xl font-bold mb-12">「三自の精神」で、自らの道を切り拓く</h2>
-<div class="max-w-4xl mx-auto grid md:grid-cols-3 gap-8">
-<div class="p-6">
-<h4 class="text-xl font-bold mb-2">自発</h4>
-<p class="text-sm text-gray-600">何事にも自ら進んで積極的に行う。</p>
-</div>
-<div class="p-6">
-<h4 class="text-xl font-bold mb-2">自治</h4>
-<p class="text-sm text-gray-600">自分自身を管理し、責任を持つ。</p>
-</div>
-<div class="p-6">
-<h4 class="text-xl font-bold mb-2">自覚</h4>
-<p class="text-sm text-gray-600">置かれている立場を認識し、行動する。</p>
-</div>
-</div>
-<div class="mt-16 bg-gray-900 text-white p-10 rounded-2xl">
-<h3 class="text-2xl font-bold mb-4">「泥臭い試行錯誤」の先にしか、世界初はない。</h3>
-<p class="text-gray-400 mb-8">理論値通りにいかない実験、数万回のシミュレーション。その「過程」を愛する君を、私たちは待っています。</p>
-<a href="#" class="inline-block bg-red-600 text-white px-10 py-4 rounded-full font-bold hover:bg-red-700 transition">募集要項を確認する</a>
-</div>
-</div>
-</section>
-<footer class="bg-gray-50 py-10 border-t">
-<div class="container mx-auto px-6 text-center text-gray-500 text-sm">
-<p>© 2024 Canon Inc. Recruitment Landing Page Concept</p>
-</div>
-</footer>
+                <div class="bg-gray-50 p-10 rounded-2xl border-b-8 border-red-600 card-hover shadow-xl">
+                    <div class="bg-red-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-eye text-2xl text-red-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">次世代センサー<br>(SPAD)</h3>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed">1フォトンを検知する「光子計数型」センサー。完全な暗闇を昼間のようにカラー化。自動運転やセキュリティの概念を変える。</p>
+                    <div class="flex flex-wrap gap-2 justify-center">
+                        <span class="bg-white text-xs px-3 py-1 rounded-full border border-gray-200">#半導体デバイス</span>
+                        <span class="bg-white text-xs px-3 py-1 rounded-full border border-gray-200">#信号処理</span>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 p-10 rounded-2xl border-b-8 border-red-600 card-hover shadow-xl">
+                    <div class="bg-red-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-dna text-2xl text-red-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">医療AI<br>(PCCT)</h3>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed">フォトンカウンティングCT。AIを用いた超高精度画像再構成により、最小限の被曝で体内の微細な異変を可視化する。</p>
+                    <div class="flex flex-wrap gap-2 justify-center">
+                        <span class="bg-white text-xs px-3 py-1 rounded-full border border-gray-200">#AI画像解析</span>
+                        <span class="bg-white text-xs px-3 py-1 rounded-full border border-gray-200">#数学的処理</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-24 bg-gray-900 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-4 italic">Skills You'll Master</h2>
+            <p class="text-gray-400 mb-16">キヤノンで得られる、一生モノの「武器」</p>
+            
+            <div class="grid lg:grid-cols-2 gap-12 text-left">
+                <div class="space-y-8">
+                    <div class="flex gap-6">
+                        <div class="text-red-500 text-3xl font-bold italic">01</div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-2">アナログ・デジタル混在回路設計</h4>
+                            <p class="text-gray-400 text-sm">高速信号処理を実現するための基板設計から、FPGAを用いたロジック設計、ASIC開発まで、ハードウェアの全工程を網羅。</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <div class="text-red-500 text-3xl font-bold italic">02</div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-2">リアルタイム組み込み制御</h4>
+                            <p class="text-gray-400 text-sm">マイクロナノ単位の物理制御を実現するC/C++プログラム。OSレスやRTOS環境での極限の最適化スキルが身に付きます。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="space-y-8">
+                    <div class="flex gap-6">
+                        <div class="text-red-500 text-3xl font-bold italic">03</div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-2">システムアーキテクチャ設計</h4>
+                            <p class="text-gray-400 text-sm">製品全体を見渡し、メカ・ソフト・電気をどう統合するか。上流工程から関わることで、真の「システムエンジニア」へ。</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <div class="text-red-500 text-3xl font-bold italic">04</div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-2">グローバルPMスキル</h4>
+                            <p class="text-gray-400 text-sm">海外拠点との共同開発。英語での技術議論を通じ、世界中どこでも通用するプロジェクトマネジメント能力を獲得。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="welfare" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/2">
+                    <h2 class="text-4xl font-bold mb-6">「役割」に応じた<br>正当な評価とリターン</h2>
+                    <p class="text-gray-600 mb-10 leading-relaxed">
+                        キヤノンは「役割等級制度」を導入しています。学歴に関わらず、担う役割の重さによって給与が決定。高専卒のエンジニアが20代後半でチームを率い、相応の待遇を得ることは珍しくありません。
+                    </p>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex justify-between items-center border-b pb-2">
+                            <span class="font-bold">高専卒初任給目安</span>
+                            <span class="text-red-600 font-bold">約21万円〜 + 諸手当</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b pb-2">
+                            <span class="font-bold">20代モデル年収</span>
+                            <span class="text-red-600 font-bold">450万〜600万円</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b pb-2">
+                            <span class="font-bold">賞与</span>
+                            <span class="text-red-600 font-bold">年2回（昨年度実績 約5.5ヶ月分）</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 grid grid-cols-2 gap-4">
+                    <div class="bg-gray-900 text-white p-8 rounded-2xl text-center">
+                        <i class="fas fa-home text-3xl mb-4 text-red-500"></i>
+                        <h4 class="font-bold mb-2 text-sm">独身寮完備</h4>
+                        <p class="text-xs text-gray-400">月1〜2万円の自己負担で都心近郊に住居を確保可能。</p>
+                    </div>
+                    <div class="bg-gray-100 p-8 rounded-2xl text-center">
+                        <i class="fas fa-plane-departure text-3xl mb-4 text-red-600"></i>
+                        <h4 class="font-bold mb-2 text-sm">海外トレーニー</h4>
+                        <p class="text-xs text-gray-600">年間約20名。若手のうちから海外拠点で実務経験。</p>
+                    </div>
+                    <div class="bg-gray-100 p-8 rounded-2xl text-center">
+                        <i class="fas fa-baby text-3xl mb-4 text-red-600"></i>
+                        <h4 class="font-bold mb-2 text-sm">育休復職率</h4>
+                        <p class="text-xs text-gray-600">ほぼ100%。ライフイベント後もキャリアを継続。</p>
+                    </div>
+                    <div class="bg-gray-900 text-white p-8 rounded-2xl text-center">
+                        <i class="fas fa-dumbbell text-3xl mb-4 text-red-500"></i>
+                        <h4 class="font-bold mb-2 text-sm">保養所・施設</h4>
+                        <p class="text-xs text-gray-400">箱根・熱海など、全国の契約施設を格安で利用。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="persona" class="py-24 bg-red-600 text-white overflow-hidden relative">
+        <div class="container mx-auto px-6 relative z-10">
+            <h2 class="text-4xl font-bold text-center mb-16 underline decoration-white decoration-2 underline-offset-8">求める人物像</h2>
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="bg-white/10 backdrop-blur-md p-10 rounded-3xl border border-white/20">
+                    <h4 class="text-2xl font-bold mb-4">自発 - Spontaneity</h4>
+                    <p class="text-red-100 text-sm mb-6">「誰かがやるのを待つ」のではなく、未解決の技術課題に自ら首を突っ込む好奇心を持つ人。</p>
+                    <ul class="text-xs space-y-2 italic">
+                        <li>#自作PC #競技プログラミング</li>
+                        <li>#ロボコン経験者</li>
+                    </ul>
+                </div>
+                <div class="bg-white/10 backdrop-blur-md p-10 rounded-3xl border border-white/20">
+                    <h4 class="text-2xl font-bold mb-4">自治 - Self-Management</h4>
+                    <p class="text-red-100 text-sm mb-6">自由な環境を楽しみつつ、自らの技術に責任を持ち、ゴールまでやり遂げる誠実さを持つ人。</p>
+                    <ul class="text-xs space-y-2 italic">
+                        <li>#研究室での粘り強い実験</li>
+                        <li>#計画的なタスク管理</li>
+                    </ul>
+                </div>
+                <div class="bg-white/10 backdrop-blur-md p-10 rounded-3xl border border-white/20">
+                    <h4 class="text-2xl font-bold mb-4">自覚 - Self-Awareness</h4>
+                    <p class="text-red-100 text-sm mb-6">自分の技術が社会にどう貢献するか。広い視野を持ち、自己の役割を認識できる人。</p>
+                    <ul class="text-xs space-y-2 italic">
+                        <li>#技術で社会を良くしたい</li>
+                        <li>#チーム開発への理解</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-white/5 rounded-full blur-3xl"></div>
+    </section>
+
+    <section id="faq" class="py-24 bg-white">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <h2 class="text-4xl font-bold text-center mb-16 italic underline decoration-red-600 decoration-4 underline-offset-8">Q&A</h2>
+            <div class="space-y-8">
+                <div class="p-8 border rounded-2xl hover:bg-gray-50 transition">
+                    <h4 class="font-bold text-lg mb-2 text-red-600">Q. 電気電子学科ですが、情報系の知識も必要ですか？</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed">A. 現代のハードウェア開発にソフトの知識は不可欠です。しかし、入社時に完璧である必要はありません。「電気の知識をベースに、ソフトも学びたい」という成長意欲を重視します。キヤノン・アカデミーなどの充実した教育体制があなたをバックアップします。</p>
+                </div>
+                <div class="p-8 border rounded-2xl hover:bg-gray-50 transition">
+                    <h4 class="font-bold text-lg mb-2 text-red-600">Q. 高専卒から管理職やエキスパートになれますか？</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed">A. 可能です。実際に多くの高専出身者が、その高い技術力を武器に「チーフエンジニア」や「課長・部長」として活躍しています。昇進試験も公平に実施されており、実力次第でキャリアは無限に広がります。</p>
+                </div>
+                <div class="p-8 border rounded-2xl hover:bg-gray-50 transition">
+                    <h4 class="font-bold text-lg mb-2 text-red-600">Q. 寮は誰でも入れますか？</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed">A. 通勤距離等の規定はありますが、自宅からの通勤が困難な若手社員の多くが利用しています。拠点ごとに整備された清潔な寮で、同期と切磋琢磨できる環境は、キヤノンならではの魅力です。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-20 text-center">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-10 italic">Your Potential is Unlimited.</h2>
+            <div class="flex flex-col items-center gap-6">
+                <a href="#" class="bg-red-600 text-white px-16 py-5 rounded-full font-bold text-xl hover:bg-red-700 transition-all hover:scale-105 shadow-2xl">
+                    プレエントリーする
+                </a>
+                <p class="text-gray-400 text-sm">自発的離職率 3.1% | エンジニアの定着率の高さは、挑戦できる環境の証です。</p>
+            </div>
+            <hr class="my-16 border-gray-800">
+            <p class="text-xs text-gray-500">© 2024-2026 Canon Inc. Special Recruitment Page for KOSEN students.</p>
+        </div>
+    </footer>
+
 </body>
 </html>
- 
